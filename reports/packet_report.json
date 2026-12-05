@@ -1,0 +1,361 @@
+{
+    "total_packets": 38,
+    "protocol_counts": {
+        "UDP": 38
+    },
+    "port_counts": {
+        "32795": 24,
+        "53": 38,
+        "32796": 2,
+        "32797": 2,
+        "1707": 2,
+        "1708": 2,
+        "1709": 2,
+        "1710": 2,
+        "1711": 2
+    },
+    "packet_details": [
+        {
+            "packet_number": 1,
+            "packet_size": 70,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 2,
+            "packet_size": 98,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 3,
+            "packet_size": 70,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 4,
+            "packet_size": 298,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 5,
+            "packet_size": 70,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 6,
+            "packet_size": 70,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 7,
+            "packet_size": 85,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 8,
+            "packet_size": 129,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 9,
+            "packet_size": 74,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 10,
+            "packet_size": 90,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 11,
+            "packet_size": 74,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 12,
+            "packet_size": 102,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 13,
+            "packet_size": 74,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 14,
+            "packet_size": 102,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 15,
+            "packet_size": 74,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 16,
+            "packet_size": 94,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 17,
+            "packet_size": 76,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 18,
+            "packet_size": 76,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 19,
+            "packet_size": 75,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 20,
+            "packet_size": 75,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 21,
+            "packet_size": 79,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 22,
+            "packet_size": 79,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 23,
+            "packet_size": 71,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32795,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 24,
+            "packet_size": 115,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32795
+        },
+        {
+            "packet_number": 25,
+            "packet_size": 82,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32796,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 26,
+            "packet_size": 105,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32796
+        },
+        {
+            "packet_number": 27,
+            "packet_size": 67,
+            "source_ip": "192.168.170.8",
+            "destination_ip": "192.168.170.20",
+            "protocol": "UDP",
+            "source_port": 32797,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 28,
+            "packet_size": 129,
+            "source_ip": "192.168.170.56",
+            "destination_ip": "217.13.4.24",
+            "protocol": "UDP",
+            "source_port": 1707,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 29,
+            "packet_size": 166,
+            "source_ip": "192.168.170.20",
+            "destination_ip": "192.168.170.8",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 32797
+        },
+        {
+            "packet_number": 30,
+            "packet_size": 129,
+            "source_ip": "217.13.4.24",
+            "destination_ip": "192.168.170.56",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 1707
+        },
+        {
+            "packet_number": 31,
+            "packet_size": 98,
+            "source_ip": "192.168.170.56",
+            "destination_ip": "217.13.4.24",
+            "protocol": "UDP",
+            "source_port": 1708,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 32,
+            "packet_size": 98,
+            "source_ip": "217.13.4.24",
+            "destination_ip": "192.168.170.56",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 1708
+        },
+        {
+            "packet_number": 33,
+            "packet_size": 140,
+            "source_ip": "192.168.170.56",
+            "destination_ip": "217.13.4.24",
+            "protocol": "UDP",
+            "source_port": 1709,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 34,
+            "packet_size": 140,
+            "source_ip": "217.13.4.24",
+            "destination_ip": "192.168.170.56",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 1709
+        },
+        {
+            "packet_number": 35,
+            "packet_size": 83,
+            "source_ip": "192.168.170.56",
+            "destination_ip": "217.13.4.24",
+            "protocol": "UDP",
+            "source_port": 1710,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 36,
+            "packet_size": 83,
+            "source_ip": "217.13.4.24",
+            "destination_ip": "192.168.170.56",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 1710
+        },
+        {
+            "packet_number": 37,
+            "packet_size": 83,
+            "source_ip": "192.168.170.56",
+            "destination_ip": "217.13.4.24",
+            "protocol": "UDP",
+            "source_port": 1711,
+            "destination_port": 53
+        },
+        {
+            "packet_number": 38,
+            "packet_size": 83,
+            "source_ip": "217.13.4.24",
+            "destination_ip": "192.168.170.56",
+            "protocol": "UDP",
+            "source_port": 53,
+            "destination_port": 1711
+        }
+    ]
+}
